@@ -32,6 +32,8 @@ def test_parse_demo_sbom() -> None:
             ("org.apache.logging.log4j:log4j-core", "2.14.1", "Maven"),
         ),
         ("pkg:golang/github.com/gin-gonic/gin@1.6.3", ("github.com/gin-gonic/gin", "1.6.3", "Go")),
+        # Composer names are vendor/package and OSV needs the full name.
+        ("pkg:composer/asm89/stack-cors@1.3.0", ("asm89/stack-cors", "1.3.0", "Packagist")),
     ],
 )
 def test_parse_purl(purl: str, expected: tuple[str, str, str]) -> None:

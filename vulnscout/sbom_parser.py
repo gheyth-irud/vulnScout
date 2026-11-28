@@ -147,8 +147,9 @@ def parse_purl(purl: str) -> tuple[str, str, str] | None:
 
     if purl_type == "maven":
         name = name_part.replace("/", ":")
-    elif purl_type == "golang" or name_part.startswith("@"):
-        # Go module paths and scoped npm packages (@scope/name) keep their prefix.
+    elif purl_type in {"golang", "composer"} or name_part.startswith("@"):
+        # Go module paths, Composer vendor/package names and scoped npm packages
+        # (@scope/name) keep their prefix: OSV expects the full name.
         name = name_part
     else:
         name = name_part.rsplit("/", 1)[-1]
