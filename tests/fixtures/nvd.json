@@ -1,0 +1,52 @@
+{
+  "CVE-2020-14343": {
+    "resultsPerPage": 1,
+    "totalResults": 1,
+    "vulnerabilities": [
+      {
+        "cve": {
+          "id": "CVE-2020-14343",
+          "metrics": {
+            "cvssMetricV31": [
+              {
+                "source": "nvd@nist.gov",
+                "type": "Primary",
+                "cvssData": {
+                  "version": "3.1",
+                  "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+                  "baseScore": 9.8,
+                  "baseSeverity": "CRITICAL"
+                }
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "CVE-2024-22195": {
+    "resultsPerPage": 1,
+    "totalResults": 1,
+    "vulnerabilities": [
+      {
+        "cve": {
+          "id": "CVE-2024-22195",
+          "metrics": {
+            "cvssMetricV31": [
+              {
+                "source": "nvd@nist.gov",
+                "type": "Primary",
+                "cvssData": {
+                  "version": "3.1",
+                  "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+                  "baseScore": 5.4,
+                  "baseSeverity": "MEDIUM"
+                }
+              }
+            ]
+          }
+        }
+      }
+    ]
+  }
+}

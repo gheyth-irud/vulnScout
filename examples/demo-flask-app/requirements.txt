@@ -1,0 +1,7 @@
+# Intentionally outdated pins: these carry public CVEs so the sample advisory
+# demonstrates real prioritisation. Do not use in production.
+Flask==2.0.1
+Jinja2==2.11.2
+requests==2.25.0
+PyYAML==5.3
+urllib3==1.26.4

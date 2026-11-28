@@ -1,0 +1,45 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "vulnscout"
+version = "0.1.0"
+description = "Vulnerability intelligence for SBOMs: OSV, NVD, EPSS and CISA KEV, ranked and explained."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "gheyth-irud" }]
+keywords = ["security", "sbom", "cyclonedx", "cve", "osv", "epss", "kev"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Topic :: Security",
+  "Intended Audience :: Developers",
+]
+
+dependencies = [
+  "typer>=0.12",
+  "requests>=2.31",
+  "jinja2>=3.1",
+  "packaging>=23.0",
+]
+
+[project.optional-dependencies]
+pdf = ["weasyprint>=62", "markdown>=3.6", "fpdf2>=2.7"]
+dev = ["pytest>=8.0", "pytest-cov>=5.0"]
+
+[project.scripts]
+vulnscout = "vulnscout.cli:app"
+
+[project.urls]
+Homepage = "https://github.com/gheyth-irud/vulnScout"
+
+[tool.hatch.build.targets.wheel]
+packages = ["vulnscout"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.coverage.run]
+source = ["vulnscout"]

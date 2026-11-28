@@ -1,0 +1,22 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "version": 1,
+  "metadata": {
+    "component": { "type": "application", "name": "fixture-app", "version": "0.1.0" }
+  },
+  "components": [
+    {
+      "type": "library",
+      "name": "pyyaml",
+      "version": "5.3",
+      "purl": "pkg:pypi/pyyaml@5.3"
+    },
+    {
+      "type": "library",
+      "name": "Jinja2",
+      "version": "2.11.2",
+      "purl": "pkg:pypi/Jinja2@2.11.2"
+    }
+  ]
+}

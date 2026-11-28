@@ -22,8 +22,12 @@ target/
 # Logs & reports
 *.log
 logs/
-reports/
+/reports/
 scan-output/
+
+# Keep the committed sample advisory for the demo app
+!examples/demo-flask-app/reports/
+!examples/demo-flask-app/reports/**
 
 # Editors & OS
 .idea/

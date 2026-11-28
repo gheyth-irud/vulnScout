@@ -1,0 +1,21 @@
+{
+  "id": "GHSA-6757-jp84-gxfx",
+  "summary": "Improper Input Validation in PyYAML",
+  "details": "A vulnerability was discovered in the PyYAML library, where it is susceptible to arbitrary code execution when it processes untrusted YAML files through the full_load method or with the Loader argument.",
+  "aliases": ["CVE-2020-14343"],
+  "severity": [
+    { "type": "CVSS_V3", "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H" }
+  ],
+  "affected": [
+    {
+      "package": { "ecosystem": "PyPI", "name": "pyyaml" },
+      "ranges": [
+        { "type": "ECOSYSTEM", "events": [{ "introduced": "5.0" }, { "fixed": "5.4" }] }
+      ]
+    }
+  ],
+  "references": [
+    { "type": "ADVISORY", "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-14343" }
+  ],
+  "database_specific": { "severity": "HIGH" }
+}

@@ -1,0 +1,15 @@
+{
+  "results": [
+    {
+      "vulns": [
+        { "id": "GHSA-6757-jp84-gxfx", "modified": "2024-01-01T00:00:00Z" },
+        { "id": "GHSA-8fww-64cx-x8p5", "modified": "2024-01-01T00:00:00Z" }
+      ]
+    },
+    {
+      "vulns": [
+        { "id": "GHSA-h5c8-rqwp-cp95", "modified": "2024-01-01T00:00:00Z" }
+      ]
+    }
+  ]
+}

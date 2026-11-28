@@ -1,0 +1,17 @@
+{
+  "title": "CISA Catalog of Known Exploited Vulnerabilities",
+  "catalogVersion": "2026.11.27",
+  "dateReleased": "2026-11-27T00:00:00.000Z",
+  "count": 1,
+  "vulnerabilities": [
+    {
+      "cveID": "CVE-2020-14343",
+      "vendorProject": "PyYAML",
+      "product": "PyYAML",
+      "vulnerabilityName": "PyYAML Untrusted Deserialization",
+      "dateAdded": "2024-03-25",
+      "shortDescription": "PyYAML allows arbitrary code execution when loading untrusted YAML.",
+      "knownRansomwareCampaignUse": "Unknown"
+    }
+  ]
+}
